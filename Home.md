@@ -55,7 +55,7 @@ Original project seems not be maintained anymore, so two choices:
 
 - Is it possible to have multiple listeners on `<all_urls>` running serialized? [Not sure](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/webRequest/onBeforeRequest) about that.
 
-- [ ] copy link right-click menu only cleans from `utm_*`.
+- [x] copy link right-click menu only cleans from `utm_*`.
 
 - [ ] add https://commentbox.io/?ref=stackshare
 
