@@ -4,6 +4,10 @@
 
 A release of a better "Link Cleaner" extension on AMO.
 
+## Name
+
+`LinkCleaner+`? `LinkCleanerNew`? `LinkCleanerWat`?
+
 ## How
 
 Original project seems not be maintained anymore, so two choices:
